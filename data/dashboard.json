@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01T06:48:14.397692+00:00",
+  "generated_at": "2026-12-02T04:22:59.777746+00:00",
   "level": 1,
-  "avg_z_score": -0.3,
+  "avg_z_score": -0.34,
   "signals": {
     "sec_insider_filings": {
       "label": "SEC Form 4 filings (insider transactions)",
-      "date": "2026-11-30",
-      "value": 1117,
-      "baseline_mean": 1030.8,
-      "z_score": 0.2
+      "date": "2026-12-01",
+      "value": 995,
+      "baseline_mean": 1035.3,
+      "z_score": -0.09
     },
     "google_trends": {
       "label": "Wikipedia pageviews panic-article basket",
@@ -18,29 +18,29 @@
         "Potassium_iodide",
         "Evacuation"
       ],
-      "date": "2026-11-29",
-      "value": 550.0,
-      "baseline_mean": 703.9,
-      "z_score": -1.72
+      "date": "2026-11-30",
+      "value": 601.0,
+      "baseline_mean": 695.6,
+      "z_score": -1.03
     },
     "vix": {
       "label": "VIX (CBOE volatility index)",
-      "date": "2026-11-30",
-      "value": 21.96,
-      "baseline_mean": 21.89,
-      "z_score": 0.01
+      "date": "2026-12-01",
+      "value": 19.26,
+      "baseline_mean": 22.01,
+      "z_score": -0.59
     },
     "e4b_command_post": {
       "label": "E-4B Nightwatch fleet airborne",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "value": 0,
       "baseline_mean": "0-1 (typical)",
       "z_score": 0.0
     },
     "polymarket_odds": {
       "label": "Polymarket crisis-question odds",
-      "date": "2026-12-01",
-      "value": "2.3%",
+      "date": "2026-12-02",
+      "value": "1.5%",
       "baseline_mean": "low single digits (typical)",
       "z_score": 0.0,
       "matched_question": "US recession by end of 2026?",
@@ -48,18 +48,13 @@
         {
           "keyword": "us recession",
           "question": "US recession by end of 2026?",
-          "probability": 0.023
+          "probability": 0.015
         }
       ]
     },
     "yacht_fleet": null
   },
   "history": [
-    {
-      "timestamp": "2026-10-16T22:12:41.255253+00:00",
-      "level": 2,
-      "avg_z_score": 0.88
-    },
     {
       "timestamp": "2026-10-17T00:34:50.902871+00:00",
       "level": 1,
@@ -954,6 +949,11 @@
       "timestamp": "2026-12-01T06:48:14.397692+00:00",
       "level": 1,
       "avg_z_score": -0.3
+    },
+    {
+      "timestamp": "2026-12-02T04:22:59.777746+00:00",
+      "level": 1,
+      "avg_z_score": -0.34
     }
   ]
 }
