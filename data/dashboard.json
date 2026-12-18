@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T02:23:54.061444+00:00",
+  "generated_at": "2026-12-18T08:15:43.921385+00:00",
   "level": 1,
-  "avg_z_score": 0.15,
+  "avg_z_score": 0.45,
   "signals": {
     "sec_insider_filings": {
       "label": "SEC Form 4 filings (insider transactions)",
-      "date": "2026-12-16",
-      "value": 1677,
-      "baseline_mean": 1311.3,
-      "z_score": 1.0
+      "date": "2026-12-17",
+      "value": 2179,
+      "baseline_mean": 1324.4,
+      "z_score": 2.33
     },
     "google_trends": {
       "label": "Wikipedia pageviews panic-article basket",
@@ -52,22 +52,9 @@
         }
       ]
     },
-    "yacht_fleet": {
-      "label": "Tracked yacht fleet in safe-haven waters",
-      "date": "2026-12-18",
-      "value": "0 of 1 tracked",
-      "baseline_mean": "0-1 (typical)",
-      "z_score": 0.0,
-      "positions_received": 1,
-      "in_haven": []
-    }
+    "yacht_fleet": null
   },
   "history": [
-    {
-      "timestamp": "2026-10-22T19:21:02.920603+00:00",
-      "level": 1,
-      "avg_z_score": 0.55
-    },
     {
       "timestamp": "2026-10-22T22:25:49.041411+00:00",
       "level": 1,
@@ -962,6 +949,11 @@
       "timestamp": "2026-12-18T02:23:54.061444+00:00",
       "level": 1,
       "avg_z_score": 0.15
+    },
+    {
+      "timestamp": "2026-12-18T08:15:43.921385+00:00",
+      "level": 1,
+      "avg_z_score": 0.45
     }
   ]
 }
