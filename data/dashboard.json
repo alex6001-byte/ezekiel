@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T23:40:26.327359+00:00",
+  "generated_at": "2026-12-19T05:02:16.921989+00:00",
   "level": 1,
-  "avg_z_score": 0.31,
+  "avg_z_score": -0.34,
   "signals": {
     "sec_insider_filings": {
       "label": "SEC Form 4 filings (insider transactions)",
-      "date": "2026-12-17",
-      "value": 2179,
-      "baseline_mean": 1324.4,
-      "z_score": 2.33
+      "date": "2026-12-18",
+      "value": 1398,
+      "baseline_mean": 1369.1,
+      "z_score": 0.07
     },
     "google_trends": {
       "label": "Wikipedia pageviews panic-article basket",
@@ -18,28 +18,28 @@
         "Potassium_iodide",
         "Evacuation"
       ],
-      "date": "2026-12-16",
-      "value": 699.0,
-      "baseline_mean": 631.1,
-      "z_score": 0.73
+      "date": "2026-12-17",
+      "value": 607.0,
+      "baseline_mean": 627.7,
+      "z_score": -0.24
     },
     "vix": {
       "label": "VIX (CBOE volatility index)",
       "date": "2026-12-18",
       "value": 17.39,
-      "baseline_mean": 23.29,
-      "z_score": -1.52
+      "baseline_mean": 23.34,
+      "z_score": -1.51
     },
     "e4b_command_post": {
       "label": "E-4B Nightwatch fleet airborne",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "value": 0,
       "baseline_mean": "0-1 (typical)",
       "z_score": 0.0
     },
     "polymarket_odds": {
       "label": "Polymarket crisis-question odds",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "value": "1.3%",
       "baseline_mean": "low single digits (typical)",
       "z_score": 0.0,
@@ -55,11 +55,6 @@
     "yacht_fleet": null
   },
   "history": [
-    {
-      "timestamp": "2026-10-23T11:41:32.218669+00:00",
-      "level": 1,
-      "avg_z_score": 0.5
-    },
     {
       "timestamp": "2026-10-23T17:11:26.402510+00:00",
       "level": 1,
@@ -954,6 +949,11 @@
       "timestamp": "2026-12-18T23:40:26.327359+00:00",
       "level": 1,
       "avg_z_score": 0.31
+    },
+    {
+      "timestamp": "2026-12-19T05:02:16.921989+00:00",
+      "level": 1,
+      "avg_z_score": -0.34
     }
   ]
 }
