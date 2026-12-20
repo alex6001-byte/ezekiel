@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:36:51.795573+00:00",
+  "generated_at": "2026-12-20T19:25:46.536342+00:00",
   "level": 1,
   "avg_z_score": 0.01,
   "signals": {
@@ -52,14 +52,17 @@
         }
       ]
     },
-    "yacht_fleet": null
+    "yacht_fleet": {
+      "label": "Tracked yacht fleet in safe-haven waters",
+      "date": "2026-12-20",
+      "value": "0 of 1 tracked",
+      "baseline_mean": "0-1 (typical)",
+      "z_score": 0.0,
+      "positions_received": 1,
+      "in_haven": []
+    }
   },
   "history": [
-    {
-      "timestamp": "2026-10-24T20:55:42.749718+00:00",
-      "level": 2,
-      "avg_z_score": 0.86
-    },
     {
       "timestamp": "2026-10-24T23:18:45.934393+00:00",
       "level": 1,
@@ -952,6 +955,11 @@
     },
     {
       "timestamp": "2026-12-20T14:36:51.795573+00:00",
+      "level": 1,
+      "avg_z_score": 0.01
+    },
+    {
+      "timestamp": "2026-12-20T19:25:46.536342+00:00",
       "level": 1,
       "avg_z_score": 0.01
     }
