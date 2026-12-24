@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T17:23:50.077087+00:00",
+  "generated_at": "2026-12-24T22:07:24.182125+00:00",
   "level": 1,
-  "avg_z_score": -0.51,
+  "avg_z_score": -0.52,
   "signals": {
     "sec_insider_filings": {
       "label": "SEC Form 4 filings (insider transactions)",
@@ -26,9 +26,9 @@
     "vix": {
       "label": "VIX (CBOE volatility index)",
       "date": "2026-12-24",
-      "value": 14.9,
+      "value": 14.82,
       "baseline_mean": 22.79,
-      "z_score": -1.85
+      "z_score": -1.87
     },
     "e4b_command_post": {
       "label": "E-4B Nightwatch fleet airborne",
@@ -55,11 +55,6 @@
     "yacht_fleet": null
   },
   "history": [
-    {
-      "timestamp": "2026-10-27T20:11:45.704467+00:00",
-      "level": 1,
-      "avg_z_score": -0.08
-    },
     {
       "timestamp": "2026-10-27T23:53:19.947259+00:00",
       "level": 1,
@@ -954,6 +949,11 @@
       "timestamp": "2026-12-24T17:23:50.077087+00:00",
       "level": 1,
       "avg_z_score": -0.51
+    },
+    {
+      "timestamp": "2026-12-24T22:07:24.182125+00:00",
+      "level": 1,
+      "avg_z_score": -0.52
     }
   ]
 }
