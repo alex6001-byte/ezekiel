@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T20:58:22.404267+00:00",
+  "generated_at": "2026-12-27T00:48:35.898975+00:00",
   "level": 1,
-  "avg_z_score": -0.63,
+  "avg_z_score": -0.87,
   "signals": {
     "sec_insider_filings": {
       "label": "SEC Form 4 filings (insider transactions)",
@@ -18,10 +18,10 @@
         "Potassium_iodide",
         "Evacuation"
       ],
-      "date": "2026-12-24",
-      "value": 606.0,
-      "baseline_mean": 607.7,
-      "z_score": -0.03
+      "date": "2026-12-25",
+      "value": 529.0,
+      "baseline_mean": 606.1,
+      "z_score": -1.19
     },
     "vix": {
       "label": "VIX (CBOE volatility index)",
@@ -32,14 +32,14 @@
     },
     "e4b_command_post": {
       "label": "E-4B Nightwatch fleet airborne",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "value": 0,
       "baseline_mean": "0-1 (typical)",
       "z_score": 0.0
     },
     "polymarket_odds": {
       "label": "Polymarket crisis-question odds",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "value": "0.6%",
       "baseline_mean": "low single digits (typical)",
       "z_score": 0.0,
@@ -55,11 +55,6 @@
     "yacht_fleet": null
   },
   "history": [
-    {
-      "timestamp": "2026-10-29T21:55:33.305330+00:00",
-      "level": 1,
-      "avg_z_score": 0.27
-    },
     {
       "timestamp": "2026-10-30T02:04:22.522526+00:00",
       "level": 1,
@@ -954,6 +949,11 @@
       "timestamp": "2026-12-26T20:58:22.404267+00:00",
       "level": 1,
       "avg_z_score": -0.63
+    },
+    {
+      "timestamp": "2026-12-27T00:48:35.898975+00:00",
+      "level": 1,
+      "avg_z_score": -0.87
     }
   ]
 }
