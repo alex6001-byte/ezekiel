@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:15:47.890030+00:00",
+  "generated_at": "2026-12-27T14:37:59.760058+00:00",
   "level": 1,
   "avg_z_score": -0.87,
   "signals": {
@@ -40,7 +40,7 @@
     "polymarket_odds": {
       "label": "Polymarket crisis-question odds",
       "date": "2026-12-27",
-      "value": "0.6%",
+      "value": "0.8%",
       "baseline_mean": "low single digits (typical)",
       "z_score": 0.0,
       "matched_question": "US recession by end of 2026?",
@@ -48,18 +48,13 @@
         {
           "keyword": "us recession",
           "question": "US recession by end of 2026?",
-          "probability": 0.006
+          "probability": 0.008
         }
       ]
     },
     "yacht_fleet": null
   },
   "history": [
-    {
-      "timestamp": "2026-10-30T08:42:49.275427+00:00",
-      "level": 1,
-      "avg_z_score": 0.27
-    },
     {
       "timestamp": "2026-10-30T16:02:13.871910+00:00",
       "level": 1,
@@ -952,6 +947,11 @@
     },
     {
       "timestamp": "2026-12-27T07:15:47.890030+00:00",
+      "level": 1,
+      "avg_z_score": -0.87
+    },
+    {
+      "timestamp": "2026-12-27T14:37:59.760058+00:00",
       "level": 1,
       "avg_z_score": -0.87
     }
