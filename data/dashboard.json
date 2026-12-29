@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T01:12:49.362662+00:00",
-  "level": 3,
-  "avg_z_score": 1.32,
+  "generated_at": "2026-12-29T08:25:21.071251+00:00",
+  "level": 2,
+  "avg_z_score": 1.24,
   "signals": {
     "sec_insider_filings": {
       "label": "SEC Form 4 filings (insider transactions)",
-      "date": "2026-12-23",
-      "value": 907,
-      "baseline_mean": 1388.5,
-      "z_score": -1.25
+      "date": "2026-12-28",
+      "value": 849,
+      "baseline_mean": 1370.7,
+      "z_score": -1.34
     },
     "google_trends": {
       "label": "Wikipedia pageviews panic-article basket",
@@ -33,14 +33,14 @@
     "e4b_command_post": {
       "label": "E-4B Nightwatch fleet airborne",
       "date": "2026-12-29",
-      "value": 1,
+      "value": 0,
       "baseline_mean": "0-1 (typical)",
-      "z_score": 0.3
+      "z_score": 0.0
     },
     "polymarket_odds": {
       "label": "Polymarket crisis-question odds",
       "date": "2026-12-29",
-      "value": "1.1%",
+      "value": "1.0%",
       "baseline_mean": "low single digits (typical)",
       "z_score": 0.0,
       "matched_question": "US recession by end of 2026?",
@@ -48,18 +48,13 @@
         {
           "keyword": "us recession",
           "question": "US recession by end of 2026?",
-          "probability": 0.011
+          "probability": 0.01
         }
       ]
     },
     "yacht_fleet": null
   },
   "history": [
-    {
-      "timestamp": "2026-10-31T18:39:03.809764+00:00",
-      "level": 1,
-      "avg_z_score": 0.63
-    },
     {
       "timestamp": "2026-10-31T22:35:16.805931+00:00",
       "level": 1,
@@ -954,6 +949,11 @@
       "timestamp": "2026-12-29T01:12:49.362662+00:00",
       "level": 3,
       "avg_z_score": 1.32
+    },
+    {
+      "timestamp": "2026-12-29T08:25:21.071251+00:00",
+      "level": 2,
+      "avg_z_score": 1.24
     }
   ]
 }
