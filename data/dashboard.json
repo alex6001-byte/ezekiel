@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T07:55:55.642126+00:00",
+  "generated_at": "2026-12-31T16:21:42.209642+00:00",
   "level": 1,
-  "avg_z_score": -0.13,
+  "avg_z_score": -0.19,
   "signals": {
     "sec_insider_filings": {
       "label": "SEC Form 4 filings (insider transactions)",
@@ -25,46 +25,41 @@
     },
     "vix": {
       "label": "VIX (CBOE volatility index)",
-      "date": "2026-12-30",
-      "value": 16.82,
-      "baseline_mean": 22.29,
-      "z_score": -1.15
+      "date": "2026-12-31",
+      "value": 18.42,
+      "baseline_mean": 22.0,
+      "z_score": -0.74
     },
     "e4b_command_post": {
       "label": "E-4B Nightwatch fleet airborne",
       "date": "2026-12-31",
-      "value": 0,
+      "value": 1,
       "baseline_mean": "0-1 (typical)",
-      "z_score": 0.0
+      "z_score": 0.3
     },
     "polymarket_odds": {
       "label": "Polymarket crisis-question odds",
       "date": "2026-12-31",
-      "value": "9.0%",
+      "value": "4.0%",
       "baseline_mean": "low single digits (typical)",
-      "z_score": 1.5,
+      "z_score": 0.5,
       "matched_question": "MERS pandemic declared by March 31?",
       "all_matches": [
         {
           "keyword": "us recession",
           "question": "US recession by end of 2026?",
-          "probability": 0.009
+          "probability": 0.007
         },
         {
           "keyword": "pandemic declared",
           "question": "MERS pandemic declared by March 31?",
-          "probability": 0.09
+          "probability": 0.04
         }
       ]
     },
     "yacht_fleet": null
   },
   "history": [
-    {
-      "timestamp": "2026-11-02T18:25:27.368121+00:00",
-      "level": 1,
-      "avg_z_score": 0.68
-    },
     {
       "timestamp": "2026-11-03T01:08:01.455408+00:00",
       "level": 2,
@@ -959,6 +954,11 @@
       "timestamp": "2026-12-31T07:55:55.642126+00:00",
       "level": 1,
       "avg_z_score": -0.13
+    },
+    {
+      "timestamp": "2026-12-31T16:21:42.209642+00:00",
+      "level": 1,
+      "avg_z_score": -0.19
     }
   ]
 }
