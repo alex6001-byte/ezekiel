@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:46:27.397062+00:00",
+  "generated_at": "2027-01-01T12:44:38.313088+00:00",
   "level": 1,
   "avg_z_score": -0.13,
   "signals": {
@@ -40,7 +40,7 @@
     "polymarket_odds": {
       "label": "Polymarket crisis-question odds",
       "date": "2027-01-01",
-      "value": "3.5%",
+      "value": "3.6%",
       "baseline_mean": "low single digits (typical)",
       "z_score": 0.5,
       "matched_question": "MERS pandemic declared by March 31?",
@@ -48,23 +48,18 @@
         {
           "keyword": "us recession",
           "question": "US recession by end of 2026?",
-          "probability": 0.007
+          "probability": 0.004
         },
         {
           "keyword": "pandemic declared",
           "question": "MERS pandemic declared by March 31?",
-          "probability": 0.035
+          "probability": 0.036
         }
       ]
     },
     "yacht_fleet": null
   },
   "history": [
-    {
-      "timestamp": "2026-11-03T16:20:02.790706+00:00",
-      "level": 1,
-      "avg_z_score": 0.71
-    },
     {
       "timestamp": "2026-11-03T21:52:45.798071+00:00",
       "level": 1,
@@ -957,6 +952,11 @@
     },
     {
       "timestamp": "2027-01-01T03:46:27.397062+00:00",
+      "level": 1,
+      "avg_z_score": -0.13
+    },
+    {
+      "timestamp": "2027-01-01T12:44:38.313088+00:00",
       "level": 1,
       "avg_z_score": -0.13
     }
